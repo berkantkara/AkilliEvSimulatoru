@@ -6,5 +6,5 @@ Kalıcı İşlem Geçmişi (`islem_gecmisi.txt`): Cihaz ekleme, açma, kapatma, 
 Geçmiş Görüntüleme ve Hata Yönetimi: Menüden işlem geçmişi okunabilir hale getirildi; dosya henüz oluşmamışsa veya sayı yerine metin girilmesi, kapalı cihazın ayarlanmaya çalışılması, geçersiz ID/senaryo seçimi gibi hatalı durumlarda programın çökmeden çalışmaya devam etmesi sağlandı.
 
 4. Haftada Kullanılan OOP ve SOLID Yapıları:
-Polymorphism (Çok Biçimlilik) & Open/Closed Principle: Farklı senaryolar `List<ISenaryo>` içinde tutulup tek bir `Calistir()` metoduyla yönetildi; yeni bir senaryo eklendiğinde `Program` veya `CihazYoneticisi` kodunu değiştirmeye gerek kalmadı.
+Polymorphism & Open/Closed Principle: Farklı senaryolar `List<ISenaryo>` içinde tutulup tek bir `Calistir()` metoduyla yönetildi; yeni bir senaryo eklendiğinde `Program` veya `CihazYoneticisi` kodunu değiştirmeye gerek kalmadı.
 Interface Segregation Principle: Senaryo davranışı yalnızca `ISenaryo` arayüzü altında toplanarak diğer sınıflardan ayrıştırıldı.
